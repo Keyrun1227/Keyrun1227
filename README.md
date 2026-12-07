@@ -1,6 +1,10 @@
+
 <div align="center">
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<img width="100%" alt="Sai Kiran banner" src="https://camo.githubusercontent.com/0e7afe21086fa7ad6f17b5d7b6627111cc8e664f250a60f70895f5cffbadaaac/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e67266865696768743d32303026636f6c6f723d303a3064313131372c35303a3166366665622c3130303a35386136666626746578743d5361692532304b6972616e26666f6e74436f6c6f723d66666666666626666f6e7453697a653d363026666f6e74416c69676e593d333826646573633d536f667477617265253230456e67696e6565722532302537432532304261636b656e64253230253236253230415049253230456e67696e656572696e6725323025374325323041492532304167656e7473266465736353697a653d31382664657363416c69676e593d3630" />
+<img align="center" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=keyrun1227&label=Profile%20views&color=1f6feb&style=flat-square" />
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:58a6ff,50:1f6feb,100:0d1117&section=footer" />
+
 
 <img alt="Typing animation: Python, FastAPI, REST APIs, AI agents" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Python+%2B+FastAPI+backends;Designing+secure+REST+APIs+with+JWT;Shipping+AI+agents+with+MCP+and+RAG;Enterprise+automation+on+Microsoft+Azure" />
 
@@ -43,7 +47,7 @@ I care about the parts of engineering that make software trustworthy: authentica
 
 ---
 
-## What I Work On
+## ⚙️ What I Work On
 
 | | Focus | What it means in practice |
 |---|---|---|
@@ -55,7 +59,7 @@ I care about the parts of engineering that make software trustworthy: authentica
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -124,7 +128,7 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 
 ---
 
-## Tech Stack
+## 🧰 Tech Stack
 
 **Core: used regularly**
 
@@ -148,7 +152,7 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 
 ---
 
-## Certifications & Recognition
+## 🏆 Certifications & Recognition
 
 <table>
 <tr>
@@ -165,7 +169,7 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 <td width="50%" valign="top">
 
 **Achievements & Leadership**
-
+- **UAE Onsite Opportunity:** Selected for an international onsite opportunity in the UAE within nine months of joining, based on my contributions and ownership of the MOHRE government project.
 - **Smart India Hackathon 2023:** National Finalist, Team Leader
 - **Inno-Expo-360:** Runner-up among 30 teams
 - **GDSC AI/ML Lead:** led AI/ML initiatives and mentored students
@@ -178,7 +182,7 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -193,7 +197,7 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -206,8 +210,5 @@ More work: **[keyrun1227.github.io/Keyrun1227](https://keyrun1227.github.io/Keyr
 
 <br/><br/>
 
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=keyrun1227&label=Profile%20views&color=1f6feb&style=flat-square" />
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:58a6ff,50:1f6feb,100:0d1117&section=footer" />
 
 </div>
