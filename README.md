@@ -1,6 +1,6 @@
 <div align="center">
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<img width="100%" alt="Sai Kiran banner" src="assests/kiranbanner.svg" />
+<img width="100%" alt="Sai Kiran banner" src="https://camo.githubusercontent.com/0e7afe21086fa7ad6f17b5d7b6627111cc8e664f250a60f70895f5cffbadaaac/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e67266865696768743d32303026636f6c6f723d303a3064313131372c35303a3166366665622c3130303a35386136666626746578743d5361692532304b6972616e26666f6e74436f6c6f723d66666666666626666f6e7453697a653d363026666f6e74416c69676e593d333826646573633d536f667477617265253230456e67696e6565722532302537432532304261636b656e64253230253236253230415049253230456e67696e656572696e6725323025374325323041492532304167656e7473266465736353697a653d31382664657363416c69676e593d3630" />
 
 <img alt="Typing animation: Python, FastAPI, REST APIs, AI agents" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Python+%2B+FastAPI+backends;Designing+secure+REST+APIs+with+JWT;Shipping+AI+agents+with+MCP+and+RAG;Enterprise+automation+on+Microsoft+Azure" />
 
