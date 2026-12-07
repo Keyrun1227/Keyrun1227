@@ -1,6 +1,6 @@
 <div align="center">
-
-<img width="100%" alt="Sai Kiran banner" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:1f6feb,100:58a6ff&text=Sai%20Kiran&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20API%20Engineering%20%7C%20AI%20Agents&descSize=18&descAlignY=60" />
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<img width="100%" alt="Sai Kiran banner" src="assests/kiranbanner.svg" />
 
 <img alt="Typing animation: Python, FastAPI, REST APIs, AI agents" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Python+%2B+FastAPI+backends;Designing+secure+REST+APIs+with+JWT;Shipping+AI+agents+with+MCP+and+RAG;Enterprise+automation+on+Microsoft+Azure" />
 
